@@ -1,0 +1,218 @@
+
+/* ESTILOS GENERALES */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #111827;
+    color: white;
+    min-height: 100vh;
+}
+
+/* ENCABEZADO */
+
+header {
+    background-color: #1e293b;
+    text-align: center;
+    padding: 35px 15px;
+    border-bottom: 3px solid #e11d48;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #cbd5e1;
+}
+
+/* CONTENEDOR */
+
+.contenedor {
+    max-width: 1100px;
+    margin: auto;
+    padding: 30px 20px;
+}
+
+/* BUSCADOR */
+
+.buscador {
+    background-color: #1e293b;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.buscador h2 {
+    margin-bottom: 20px;
+}
+
+.barra-busqueda {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+input {
+    width: 70%;
+    padding: 14px;
+    border-radius: 7px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+}
+
+button {
+    background-color: #e11d48;
+    color: white;
+    padding: 14px 25px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #be123c;
+}
+
+button:disabled {
+    background-color: #64748b;
+    cursor: not-allowed;
+}
+
+.ayuda {
+    color: #94a3b8;
+    margin-top: 15px;
+    font-size: 13px;
+}
+
+/* RESULTADOS */
+
+.resultados {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+/* TARJETAS */
+
+.tarjeta {
+    background-color: #1e293b;
+    border-radius: 12px;
+    overflow: hidden;
+    display: flex;
+    gap: 15px;
+    padding: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+.tarjeta img {
+    width: 130px;
+    min-width: 130px;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.informacion {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.informacion h3 {
+    color: #fb7185;
+    font-size: 19px;
+}
+
+.anio {
+    color: #facc15;
+    font-weight: bold;
+}
+
+.sinopsis {
+    color: #cbd5e1;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* MENSAJES */
+
+.mensaje-inicial,
+.mensaje-error,
+.cargando {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 30px;
+    background-color: #1e293b;
+    border-radius: 10px;
+}
+
+.mensaje-error {
+    color: #fca5a5;
+}
+
+.cargando {
+    color: #facc15;
+}
+
+/* PIE DE PÁGINA */
+
+footer {
+    background-color: #1e293b;
+    text-align: center;
+    padding: 22px;
+    margin-top: 40px;
+    color: #94a3b8;
+    line-height: 1.8;
+}
+
+/* DISEÑO RESPONSIVE */
+
+@media (max-width: 800px) {
+
+    .resultados {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media (max-width: 550px) {
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    .barra-busqueda {
+        flex-direction: column;
+    }
+
+    input {
+        width: 100%;
+    }
+
+    button {
+        width: 100%;
+    }
+
+    .tarjeta {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .tarjeta img {
+        width: 160px;
+        height: 220px;
+    }
+
+}

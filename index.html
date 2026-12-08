@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Buscador de Películas</title>
+
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>🎬 Buscador de Películas</h1>
+        <p>Encuentra información de tus películas favoritas</p>
+    </header>
+
+    <main class="contenedor">
+
+        <section class="buscador">
+
+            <h2>Buscar una película</h2>
+
+            <div class="barra-busqueda">
+
+                <input
+                    type="text"
+                    id="nombrePelicula"
+                    placeholder="Ejemplo: Avengers, Avatar, Titanic..."
+                >
+
+                <button id="btnBuscar">
+                    Buscar
+                </button>
+
+            </div>
+
+            <p class="ayuda">
+                Escribe el título de una película para consultar información.
+            </p>
+
+        </section>
+
+        <!-- Aquí aparecerán los mensajes y resultados -->
+
+        <section id="resultados" class="resultados">
+
+            <p class="mensaje-inicial">
+                🍿 ¡Busca una película para comenzar!
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Buscador de Películas | Proyecto JavaScript</p>
+        <p>Información consultada mediante una API pública</p>
+    </footer>
+
+    <script src="peliculas.js"></script>
+
+</body>
+
+</html>
